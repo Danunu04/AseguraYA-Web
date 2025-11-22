@@ -1,0 +1,41 @@
+<div
+  class="mt-16 md:ml-4 bg-white/10 relative backdrop-blur-md 
+         border border-white/40 rounded-2xl px-6 py-6 
+         text-white shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+         transition md:h-80 w-fit"
+>
+    <h1 class="text-teal-900 font-bold text-center md:mb-10 text-2xl">Log In</h1>
+    <form action="logIn" class="flex flex-col gap-4 w-full">
+
+        <input 
+            type="number" 
+            placeholder="DNI"
+            [(ngModel)]="Dni"
+            name="Dni"
+            class="px-4 py-2 rounded-xl bg-white/20 backdrop-blur-sm text-white 
+                   placeholder-white/60 border border-white/30 outline-none
+                   [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+        />
+        <div>
+        <input 
+            type="password" 
+            id="passwordInput"
+            placeholder="Contraseña"
+            [(ngModel)]="Password"
+            name="Password"
+            class="px-4 py-2 rounded-xl bg-white/20 backdrop-blur-sm text-white 
+                   placeholder-white/60 border border-white/30 outline-none"
+        />
+        <button id="togglePassword" class="md:ml-1 md:w- mt-4 bg-white/15 relative backdrop-blur-lg border border-white/40 
+                   rounded-2xl px-2 py-2 text-white font-medium  hover:bg-white/25 transition" (click)="mostrar()"><span id="toggleIcon" class="pi pi-lock"></span></button></div>
+
+        <input 
+            type="submit" 
+            value="Ingresar"
+            class="mt-4 bg-white/15 relative backdrop-blur-lg border border-white/40 
+                   rounded-2xl px-4 py-2 text-white font-medium 
+                   shadow-[0_10px_25px_rgba(0,0,0,0.15)] hover:bg-white/25 transition"
+            (click)="LogIn()"/>
+
+    </form>
+</div>

@@ -1,0 +1,167 @@
+
+
+    <div class="flex md:mt-2 md:flex-1 h-[30px] ml-4">
+    @if(Mostrar)
+    {
+    <ul>
+        <li>
+            <a 
+                routerLink="/logIn"
+                routerLinkActive="active-link"
+                class="
+                    md:ml-4
+                    relative
+                    flex items-center gap-2
+                    bg-[rgba(255,255,255,0.1)]
+                    backdrop-blur-md
+                    border border-white/40
+                    rounded-2xl
+                    px-4 py-2
+                    text-white font-medium
+
+                    shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+                    hover:bg-white/20
+                    transition
+
+                    before:absolute before:inset-x-4 before:-bottom-1.5
+                    before:h-2 before:rounded-full
+                    before:bg-white/30
+                    before:blur-xl
+                "
+            >
+                <span class="pi pi-user text-white"></span>
+                Usuarios
+            </a>
+        </li>
+    </ul>
+    <!--<ul>
+        <li>
+            <a 
+                routerLink="/logIn"
+                routerLinkActive="active-link"
+                class="
+                    md:ml-4
+                    
+                    relative
+                    flex items-center gap-2
+                    bg-white/15
+                    backdrop-blur-xl
+                    border border-white/40
+                    rounded-2xl
+                    px-4 py-2
+                    text-white font-medium
+
+                    shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+                    hover:bg-white/20
+                    transition
+
+                    before:absolute before:inset-x-4 before:-bottom-1.5
+                    before:h-2 before:rounded-full
+                    before:bg-white/30
+                    before:blur-xl
+                "
+            >
+                <span class="pi pi-user text-white"></span>
+                Usuarios
+            </a>
+        </li>
+    </ul>
+    <ul>
+        <li>
+            <a 
+                routerLink="/logIn"
+                routerLinkActive="active-link"
+                class="
+                    md:ml-4 
+                    relative
+                    flex items-center gap-2
+                    bg-white/15
+                    backdrop-blur-xl
+                    border border-white/40
+                    rounded-2xl
+                    px-4 py-2
+                    text-white font-medium
+
+                    shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+                    hover:bg-white/20
+                    transition
+
+                    before:absolute before:inset-x-4 before:-bottom-1.5
+                    before:h-2 before:rounded-full
+                    before:bg-white/30
+                    before:blur-xl
+                "
+            >
+                <span class="pi pi-user text-white"></span>
+                Usuarios
+            </a>
+        </li>
+    </ul>
+    <ul>
+        <li>
+            <a 
+                routerLink="/logIn"
+                routerLinkActive="active-link"
+                class="
+                    md:ml-4 
+                    relative
+                    flex items-center gap-2
+                    bg-white/15
+                    backdrop-blur-xl
+                    border border-white/40
+                    rounded-2xl
+                    px-4 py-2
+                    text-white font-medium
+
+                    shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+                    hover:bg-white/20
+                    transition
+
+                    before:absolute before:inset-x-4 before:-bottom-1.5
+                    before:h-2 before:rounded-full
+                    before:bg-white/30
+                    before:blur-xl
+                "
+            >
+                <span class="pi pi-user text-white"></span>
+                Usuarios
+            </a>
+        </li>
+    </ul>
+    <ul>
+        <li>
+            <a 
+                routerLink="/logIn"
+                routerLinkActive="active-link"
+                class="
+                    md:ml-4
+                    relative
+                    flex items-center gap-2
+                    bg-white/15
+                    backdrop-blur-xl
+                    border border-white/40
+                    rounded-2xl
+                    px-4 py-2
+                    text-white font-medium
+
+                    shadow-[0_10px_25px_rgba(0,0,0,0.15)]
+                    hover:bg-white/20
+                    transition
+
+                    before:absolute before:inset-x-4 before:-bottom-1.5
+                    before:h-2 before:rounded-full
+                    before:bg-white/30
+                    before:blur-xl
+                "
+            >
+                <span class="pi pi-user text-white"></span>
+                Usuarios
+            </a>
+        </li>
+    </ul>-->
+    }
+<button class="md:ml-4 border border-teal-300 w-[41px] h-[41px] rounded-3xl" (click)="ActivarMenu()"><span class="pi pi-bars text-teal-300"></span></button>
+<router-outlet></router-outlet>
+</div>
+
+
